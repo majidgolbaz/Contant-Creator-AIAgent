@@ -1,0 +1,7 @@
+openai
+python-dotenv
+requests
+python-docx
+feedparser
+beautifulsoup4
+pytest
